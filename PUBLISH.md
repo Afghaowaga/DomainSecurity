@@ -28,6 +28,12 @@ Start Command: python -m uvicorn app.main:app --host 0.0.0.0 --port $PORT
 Health Check Path: /health
 ```
 
+If the logs still show Python 3.14, set this Render environment variable:
+
+```text
+PYTHON_VERSION=3.12.10
+```
+
 Health check:
 
 ```text

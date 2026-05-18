@@ -13,6 +13,12 @@ Start Command: python -m uvicorn app.main:app --host 0.0.0.0 --port $PORT
 Health Check Path: /health
 ```
 
+If Render still shows Python 3.14 in the deploy logs, add this environment variable in the Render dashboard:
+
+```text
+PYTHON_VERSION=3.12.10
+```
+
 4. After deploy, open:
 
 ```text
