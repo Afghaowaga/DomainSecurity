@@ -22,6 +22,7 @@ Recommended first host: Render free web service.
 Settings:
 
 ```text
+Python Version: 3.12.10
 Build Command: pip install -r requirements.txt
 Start Command: uvicorn app.main:app --host 0.0.0.0 --port $PORT
 ```
@@ -63,4 +64,3 @@ Ultra: $15/month for 100,000 requests/month
 ```
 
 Copy the marketplace text from `rapidapi-listing.md`.
-

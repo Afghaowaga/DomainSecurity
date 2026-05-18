@@ -7,6 +7,7 @@
 3. Use:
 
 ```text
+Python Version: 3.12.10
 Build Command: pip install -r requirements.txt
 Start Command: uvicorn app.main:app --host 0.0.0.0 --port $PORT
 ```
@@ -32,4 +33,3 @@ Keep the older path endpoint available too:
 ```text
 GET /api/v1/domain/{domain}
 ```
-
