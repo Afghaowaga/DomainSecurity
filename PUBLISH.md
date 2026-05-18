@@ -24,7 +24,8 @@ Settings:
 ```text
 Python Version: 3.12.10
 Build Command: pip install -r requirements.txt
-Start Command: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+Start Command: python -m uvicorn app.main:app --host 0.0.0.0 --port $PORT
+Health Check Path: /health
 ```
 
 Health check:
